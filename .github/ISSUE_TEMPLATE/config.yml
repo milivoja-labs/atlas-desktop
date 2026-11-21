@@ -6,6 +6,9 @@ contact_links:
   - name: Questions and ideas
     url: https://github.com/milivoja-labs/atlas-desktop/discussions
     about: Ask a question, share an idea or tell us what you'd want ATLAS to do.
+  - name: Chat on Discord
+    url: https://discord.gg/atkUBQFAC
+    about: Talk with the ATLAS team and other testers.
   - name: Security vulnerability (private)
     url: https://github.com/milivoja-labs/atlas-desktop/security/advisories/new
     about: Report security problems privately, not as a public issue.

@@ -18,6 +18,7 @@
   <a href="#what-you-can-say">What it does</a> ·
   <a href="#requirements">Requirements</a> ·
   <a href="https://github.com/milivoja-labs/atlas-desktop/discussions">Discussions</a> ·
+  <a href="https://discord.gg/atkUBQFAC">Discord</a> ·
   <a href="https://www.atlascomputers.ai">atlascomputers.ai</a>
 </p>
 
@@ -97,6 +98,7 @@ This alpha's biggest unknown is how setup goes on PCs other than ours. The most 
 - **Installed it?** Add your GPU and how setup went to the [installation reports thread](https://github.com/milivoja-labs/atlas-desktop/issues/1), even if it all just worked.
 - **Found a bug or missing feature?** [Open an issue](https://github.com/milivoja-labs/atlas-desktop/issues/new/choose). There are templates for bugs, installation problems and feature requests.
 - **Have an idea or question?** Start a [discussion](https://github.com/milivoja-labs/atlas-desktop/discussions).
+- **Want to chat?** Join the [ATLAS Discord](https://discord.gg/atkUBQFAC) to talk with us and other testers.
 
 Please never upload passwords, personal documents or private conversations. Send logs creates a zip of logs and PC specs only, so look through it before you attach it. Report security problems privately: see [SECURITY.md](SECURITY.md).
 
