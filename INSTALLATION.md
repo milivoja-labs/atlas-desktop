@@ -1,4 +1,4 @@
-# Installing ATLAS Desktop (v0.6.1-alpha)
+# Installing ATLAS Desktop (v0.6.2-alpha)
 
 This guide is for everyone. No technical knowledge needed.
 
@@ -34,16 +34,16 @@ Before installing:
 
 ## 2. Verify the download
 
-1. Download `ATLAS_Setup_0.6.1_Alpha.exe` and `SHA256SUMS.txt` from the [Releases page](https://github.com/milivoja-labs/atlas-desktop/releases/tag/v0.6.1-alpha). Only download ATLAS from there.
+1. Download `ATLAS_Setup_0.6.2_Alpha.exe` and `SHA256SUMS.txt` from the [Releases page](https://github.com/milivoja-labs/atlas-desktop/releases/tag/v0.6.2-alpha). Only download ATLAS from there.
 2. Open **PowerShell**: press the Windows key, type `PowerShell`, press Enter.
 3. Go to your Downloads folder and compute the file's fingerprint:
 
    ```powershell
    cd $HOME\Downloads
-   Get-FileHash .\ATLAS_Setup_0.6.1_Alpha.exe -Algorithm SHA256
+   Get-FileHash .\ATLAS_Setup_0.6.2_Alpha.exe -Algorithm SHA256
    ```
 
-4. Compare the long `Hash` value with the line for `ATLAS_Setup_0.6.1_Alpha.exe` in `SHA256SUMS.txt`. Letter case doesn't matter.
+4. Compare the long `Hash` value with the line for `ATLAS_Setup_0.6.2_Alpha.exe` in `SHA256SUMS.txt`. Letter case doesn't matter.
    - **They match:** the file is exactly what we published.
    - **They don't match:** don't run it. Delete it, download again, and [tell us](https://github.com/milivoja-labs/atlas-desktop/issues/new/choose) if it still doesn't match.
 
@@ -58,7 +58,7 @@ What that means for you:
 
 ## 3. Run Setup
 
-1. Double-click `ATLAS_Setup_0.6.1_Alpha.exe`.
+1. Double-click `ATLAS_Setup_0.6.2_Alpha.exe`.
 2. Setup shows the **minimum requirements**, each marked:
    - **✓** your PC meets it;
    - **!** your PC falls short (Setup explains below the list).

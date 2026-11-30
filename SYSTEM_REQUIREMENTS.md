@@ -1,4 +1,4 @@
-# System requirements — ATLAS Desktop v0.6.1-alpha
+# System requirements — ATLAS Desktop v0.6.2-alpha
 
 | | Setup refuses | Setup warns | Minimum | Recommended |
 |---|---|---|---|---|

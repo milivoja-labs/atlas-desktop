@@ -1,4 +1,4 @@
-# Known issues — ATLAS Desktop v0.6.1-alpha
+# Known issues — ATLAS Desktop v0.6.2-alpha
 
 This is an alpha. These are the issues we know about. If you find something that isn't listed here, please [report it](https://github.com/milivoja-labs/atlas-desktop/issues/new/choose).
 
@@ -25,7 +25,7 @@ This is an alpha. These are the issues we know about. If you find something that
 ## Features
 
 - **Conversations aren't kept after a restart.** What ATLAS *learned* about you is kept (memory), but the conversation itself starts fresh.
-- **The Wi-Fi list in Settings is empty when Windows Location is off.** Recent Windows 11 builds only let apps scan for Wi-Fi networks with Location enabled (Windows Settings → Privacy & security → Location). Windows' own `netsh` behaves the same way.
+- **ATLAS can't list Wi-Fi networks when Windows Location is off.** It now says so in Settings instead of showing an empty list. Recent Windows 11 builds only let apps scan for Wi-Fi networks with Location enabled (Windows Settings → Privacy & security → Location). Windows' own `netsh` behaves the same way.
 - **Wi-Fi and Bluetooth connection, power actions, and headset unplug/replug recovery** are Experimental.
 - **Mail** isn't available yet (Planned).
 - **Web search** needs the internet and uses DuckDuckGo.

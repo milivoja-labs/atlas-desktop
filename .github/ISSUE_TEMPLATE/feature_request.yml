@@ -26,4 +26,4 @@ body:
     id: version
     attributes:
       label: ATLAS version you're using (if any)
-      placeholder: "0.6.1"
+      placeholder: "0.6.2"

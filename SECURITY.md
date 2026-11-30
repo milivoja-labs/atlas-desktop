@@ -16,7 +16,7 @@ Only the ATLAS team can see these reports. Please include:
 
 We'll acknowledge reports as soon as we can. This is a small team and an alpha, so we can't promise a fixed response time yet.
 
-Supported version: **only the latest release** (currently v0.6.1-alpha).
+Supported version: **only the latest release** (currently v0.6.2-alpha).
 
 ## How ATLAS is built to protect you
 
