@@ -54,11 +54,24 @@ ATLAS Desktop is the software half, running as an app on Windows. A dedicated AT
 
 1. Download **[`ATLAS_Setup_0.6.1_Alpha.exe`](https://github.com/milivoja-labs/atlas-desktop/releases/tag/v0.6.1-alpha)** (about 25 MB).
 2. Optional: check it against [`SHA256SUMS.txt`](https://github.com/milivoja-labs/atlas-desktop/releases/tag/v0.6.1-alpha) ([how](INSTALLATION.md#2-verify-the-download)), or see its [VirusTotal report](https://www.virustotal.com/gui/file/3495a1ef74b00ab59e433295fdb0f2cebb5aee2111f7e770fe9e7f8b79b42a05).
-3. Run it. Windows SmartScreen will warn you because the installer isn't code-signed yet: click **More info → Run anyway**. Setup checks your PC first and needs no administrator rights.
+3. Run it. Because the installer isn't code-signed yet, Windows or your browser may warn that it's an unrecognised app. [Is it safe?](#is-it-safe) Setup checks your PC first and needs no administrator rights.
 4. Setup downloads the AI model, speech recognition and the voice (about 12 GB, 30–90 minutes).
 5. Launch ATLAS and say hello.
 
 Full guide and troubleshooting: [INSTALLATION.md](INSTALLATION.md).
+
+### Is it safe?
+
+The warning appears because ATLAS is new and not code-signed yet: Windows hasn't seen many downloads of this file and can't show a verified publisher. Code signing is planned. Until then, here is what you can check yourself:
+
+- **The file is the one we published.** Its SHA-256 checksum must match [`SHA256SUMS.txt`](https://github.com/milivoja-labs/atlas-desktop/releases) on the release page ([how](INSTALLATION.md#2-verify-the-download)). Only download it from this GitHub page or [atlascomputers.ai](https://www.atlascomputers.ai).
+- **Microsoft Defender doesn't flag it.** See the [VirusTotal report](https://www.virustotal.com/gui/file/3495a1ef74b00ab59e433295fdb0f2cebb5aee2111f7e770fe9e7f8b79b42a05) for the current installer.
+- **It says who made it.** Right-click the file → Properties → Details shows MILIVOJA HOLDING LLC, ATLAS Desktop and the version (from v0.6.2).
+- **It needs no administrator rights** and installs into your own user folder by default.
+- **Everything it downloads is checked:** Python against a fixed checksum, Ollama against Ollama Inc.'s signature, Python packages at exact versions. The full list is in [PRIVACY.md](PRIVACY.md#when-atlas-uses-the-internet).
+- **It sends nothing about you to us.** No telemetry or analytics; see [PRIVACY.md](PRIVACY.md).
+
+We'll never ask you to turn off Windows security or your antivirus. If your antivirus flags ATLAS, please [tell us](https://github.com/milivoja-labs/atlas-desktop/issues/new/choose) which one and what it said.
 
 ## Requirements
 
